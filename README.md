@@ -341,6 +341,7 @@ Pro-grade interfaces for serious traders — Bloomberg-style charts, advanced or
 | **Pear Interface** | Arbitrum | Pair-trading terminal on Pear Protocol | 🟢 Live | [pear.garden](https://pear.garden/) |
 | **Phantom Perps** | Hyperliquid | Hyperliquid trading inside Phantom wallet | 🟢 Live | [phantom.com](https://phantom.com/) |
 | **MetaMask Perps** | Hyperliquid | Hyperliquid trading inside MetaMask | 🟢 Live | [metamask.io](https://metamask.io/) |
+| **Reflekt** | Hyperliquid, Binance, Bybit | All-in-one perp & spot suite: multi-exchange trading terminal (DOM, on-chart orders, TP/SL) paired with fill analytics, real-time behavioral leak alerts (in-app & Telegram), and Reflekt Brain, a personal trading agent (no signals); read-only keys for analytics, trade-only API keys (Binance, Bybit) & agent wallet (Hyperliquid) for execution with no withdrawal permissions | 🟡 Invite-only alpha | [reflekt.trade](https://reflekt.trade/) |
 
 ---
 
