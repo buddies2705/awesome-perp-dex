@@ -362,6 +362,7 @@ Funding rates, open interest, liquidation maps, volume comparisons, market-share
 | **DEXrabbit** | Sol, ETH, BSC, Base, Tron, Polygon, Arb, Optimism + Polymarket | DexScreener alternative — live token / pair / heatmap analytics with AI overviews. Powered by Bitquery. | [dexrabbit.bitquery.io](https://dexrabbit.bitquery.io/) |
 | **a1 Research** | Industry research | "Perp DEX Wars" deep-dive reports | [a1research.io](https://a1research.io/) |
 | **Hyperliquid Guide** | Hyperliquid | Funding rate, OI, volume tools and guides | [hyperliquidguide.com](https://hyperliquidguide.com/) |
+| **SypherScore** | Cross-DEX (QFEX, TxFlow, Arcus, Ondo, RISEx, Lighter, Hyperliquid) | Funding-rate arbitrage scanner, live QFEX & Ondo Cost Indexes ($1M turnover cost), wallet farming checker | [sypherscore.com](https://sypherscore.com/) |
 
 ---
 
@@ -409,6 +410,7 @@ Hyperliquid's fully on-chain orderbook means **everyone's positions are public**
 | **3Commas** | CEX + DEX | Bots, grid, DCA, signals | 🟢 Live | [3commas.io](https://app.3commas.io/auth/registration?utm_source=referral&utm_medium=cabinet&c=coinmonks) |
 | **Cryptohopper** | CEX + DEX | Cloud trading bots | 🟢 Live | [cryptohopper.com](https://www.cryptohopper.com/?atid=15596) |
 | **xlev-v Hyperliquid Bot** | Open-source | GitHub-hosted Hyperliquid bot | 🟢 Live | [GitHub](https://github.com/xlev-v/Hyperliquid-Trading-Bot) |
+| **Vesper by SypherScore** | Non-custodial hosted bot | Automated market-making, Smart Taker & delta-neutral pairs across QFEX, Imperial (Solana), RISEx × Lighter RH, Ondo Perps, PopDEX, TxFlow, Arcus & Entropy (trade-only keys) | 🟢 Live | [sypherscore.com/vesper](https://sypherscore.com/vesper) |
 
 ---
 
