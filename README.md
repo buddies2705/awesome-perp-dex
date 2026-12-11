@@ -358,6 +358,7 @@ Funding rates, open interest, liquidation maps, volume comparisons, market-share
 | **Coinperps** | CEX + DEX | Cross-venue funding rates, OI, liquidations | [coinperps.com](https://www.coinperps.com/) |
 | **HypeFlows** | Hyperliquid | Hyperliquid market-share vs CEXs in real time | [hypeflows.com](https://hypeflows.com/) |
 | **HyperTracker** | Hyperliquid | Wallet behaviour, top traders, push alerts | [hypertracker.xyz](https://hypertracker.xyz/) |
+| **RektCheck** | Hyperliquid + CEX Fee Compare | Read-only 200-whale directory, live liquidation risk radar, HL vs Binance/Bybit/dYdX/Lighter fee calculator & read-only MCP | [roastmytrade.com/whales](https://roastmytrade.com/whales) |
 | **Hyperscanner** | Hyperliquid + HyperEVM | Unified analytics + block explorer | [hyperscanner.app](https://www.hyperscanner.app/) |
 | **DEXrabbit** | Sol, ETH, BSC, Base, Tron, Polygon, Arb, Optimism + Polymarket | DexScreener alternative — live token / pair / heatmap analytics with AI overviews. Powered by Bitquery. | [dexrabbit.bitquery.io](https://dexrabbit.bitquery.io/) |
 | **a1 Research** | Industry research | "Perp DEX Wars" deep-dive reports | [a1research.io](https://a1research.io/) |
