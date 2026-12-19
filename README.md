@@ -356,6 +356,7 @@ Funding rates, open interest, liquidation maps, volume comparisons, market-share
 | **PerpScope** | Cross-DEX | Compare fees, points, airdrops across perp DEXs | [perpscope.com](https://www.perpscope.com/) |
 | **PerpScout** | Cross-DEX | Tier list of perp DEXs for traders | [perpscout.com](http://perpscout.com/) |
 | **Coinperps** | CEX + DEX | Cross-venue funding rates, OI, liquidations | [coinperps.com](https://www.coinperps.com/) |
+| **Fundingo** | Perp DEXs + CEXs (Hyperliquid + HIP-3, Lighter, Aster, Variational, Pacifica + more) | Live price spread and funding gap for the same asset between any two venues, 24h/3d/7d averages, costs simulator, free MCP | [fundingo.si](https://fundingo.si/) |
 | **HypeFlows** | Hyperliquid | Hyperliquid market-share vs CEXs in real time | [hypeflows.com](https://hypeflows.com/) |
 | **HyperTracker** | Hyperliquid | Wallet behaviour, top traders, push alerts | [hypertracker.xyz](https://hypertracker.xyz/) |
 | **Hyperscanner** | Hyperliquid + HyperEVM | Unified analytics + block explorer | [hyperscanner.app](https://www.hyperscanner.app/) |
