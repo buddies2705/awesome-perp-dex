@@ -508,6 +508,7 @@ Connect AI agents (Claude, Cursor, ChatGPT) directly to perp DEX data and execut
 
 ### Research & Analysis
 - [**a1 Research — Perp DEX Wars**](https://a1research.io/blog/perp-dex-wars-the-8-trillion-institutional-endgame) — Long-form on the $8T perp opportunity
+- [**BTCMox — Funding APR vs Return on Capital**](https://www.btcmox.com/funding-apr-vs-return-on-capital/) — Worked Bitcoin hedge example comparing funding on notional with returns on committed capital
 - [**RockawayX — Solana Derivatives Landscape**](https://medium.com/rockaway-blockchain/derivatives-landscape-on-solana-in-2024-dffbd93e20d7) — Solana perp deep-dive
 - [**Litmosis — OPOS Perps Mechanisms**](https://www.litmosis.com/p/solana-derivatives-landscape-opos) — Mechanism design overview
 - [**BlockEden — 23 Perp DEXs Lining Up for Airdrops**](https://blockeden.xyz/blog/2026/04/28/perp-dex-cohort-2026-lighter-airdrop-hyperliquid-long-tail/) — 2026 airdrop cohort
