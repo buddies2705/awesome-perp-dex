@@ -337,7 +337,7 @@ Pro-grade interfaces for serious traders — Bloomberg-style charts, advanced or
 | **Bullpen** | Solana + Hyperliquid | Co-founded by Ansem; web, mobile, Telegram | 🟢 Live | [bullpen.fi](https://bullpen.fi/@agile-yak) |
 | **Altitude** | HyperEVM | Built for HyperEVM token + perp trading | 🟢 Live | [altitude.xyz](https://altitude.xyz/) |
 | **Brahma** | Hyperliquid + EVMs | Strategy orchestration layer for automated perp trading | 🟢 Live | [brahma.fi](https://brahma.fi/) |
-| **Nyria** | Alert automation | TradingView, Discord, Telegram and webhook alerts to Hyperliquid perp orders via API wallet | ðŸŸ¢ Live | [nyria.io](https://nyria.io/automate/tradingview-to-hyperliquid) |
+| **Nyria** | Alert automation | TradingView, Discord, Telegram and webhook alerts to Hyperliquid perp orders via API wallet | 🟢 Live | [nyria.io](https://nyria.io/automate/tradingview-to-hyperliquid) |
 | **Defined.fi** | Multi-chain | Multi-chain terminal & token screener with Hyperliquid support | 🟢 Live | [defined.fi](https://defined.fi/) |
 | **Pear Interface** | Arbitrum | Pair-trading terminal on Pear Protocol | 🟢 Live | [pear.garden](https://pear.garden/) |
 | **Phantom Perps** | Hyperliquid | Hyperliquid trading inside Phantom wallet | 🟢 Live | [phantom.com](https://phantom.com/) |
