@@ -393,6 +393,7 @@ Hyperliquid's fully on-chain orderbook means **everyone's positions are public**
 | **WunderTrading** | Multi-DEX | TradingView webhook copy + bots | 🟢 Live | [wundertrading.com](https://wundertrading.com/en/trader/register?ref=wbt8e5404fc) |
 | **goodcryptoX** | Multi-DEX | Multi-venue automation incl. Hyperliquid | 🟢 Live | [goodcrypto.app](https://goodcrypto.app/) |
 | **Hyperbot** | Hyperliquid + Aster | AI-tagged copy trading, 0.1% service fee | 🟢 Live | [hyperbot.network](https://hyperbot.network/) |
+| **DarkTrade** | Hyperliquid | Copy one open trade or a tracked whale's future trades on your own account; trade-only key can't withdraw; 0.05% fee per fill | 🟢 Live | [darktrade.ai](https://darktrade.ai/copy-trading) |
 
 ---
 
