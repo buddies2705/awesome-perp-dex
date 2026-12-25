@@ -163,6 +163,7 @@ Solana hosts the second-largest perp ecosystem after Hyperliquid, with 400ms slo
 | **Raydium Perps** | Pool | Perp module from the Raydium DEX | 🟢 Live | [perps.raydium.io](https://perps.raydium.io/) |
 | **01 Exchange** | CLOB | Solana perp + options DEX | 🟢 Live | [01.xyz](https://01.xyz/ref/019d20fd-360e-714b-a67a-4f2f91676313) |
 | **Mango Markets** | CLOB | OG Solana perp + spot + lending | 🟢 Live | [mango.markets](https://app.mango.markets/) |
+| **UpDownGo** | Oracle-based, no order book | BTC and ETH perpetuals on Solana mainnet and Elysium testnet | 🟢 Live (Solana) · 🟡 Testnet (Elysium) | [updowngo.app](https://updowngo.app) |
 | **Zeta Markets** | CLOB | Solana derivatives platform | 🟢 Live | [zeta.markets](https://www.zeta.markets/) |
 | **Phoenix** | CLOB | Solana orderbook used by perp front-ends | 🟢 Live | [phoenix.trade](https://www.phoenix.trade/) |
 | **Axiom** | Pool | Solana memecoin + perp interface | 🟢 Live | [axiom.trade](https://axiom.trade/@ny2025) |
