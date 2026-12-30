@@ -379,6 +379,7 @@ Hyperliquid's fully on-chain orderbook means **everyone's positions are public**
 | **HyperX** | Hyperliquid | Native Hyperliquid trader discovery + copy | 🟢 Live | [hyperx.app](https://hyperx.app/) |
 | **whale-tracker-mcp** | Multi-chain | MCP server for whale tx tracking via AI agents | 🟢 Live | [GitHub](https://github.com/kukapay/whale-tracker-mcp) |
 | **hyperliquid-whalealert-mcp** | Hyperliquid | Real-time whale alerts via MCP | 🟢 Live | [GitHub](https://github.com/kukapay/hyperliquid-whalealert-mcp) |
+| **Mira** | Hyperliquid | AI-first wallet analysis that turns traders with repeatable edge into portfolio strategies | 🟡 Beta | [mirafinance.xyz](https://mirafinance.xyz/) |
 
 ---
 
