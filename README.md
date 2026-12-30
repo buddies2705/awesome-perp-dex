@@ -191,6 +191,7 @@ Arbitrum was the original "perp DEX chain" — and despite Hyperliquid's rise, i
 | **Symm.io** | Intent-based | Multi-venue intent-based perp protocol | 🟢 Live | [symm.io](https://symm.io/) |
 | **HMX** | Pool | Multi-asset collateral, 1000x leverage | 🟢 Live | [hmx.org](https://hmx.org/) |
 | **IPOR** | Rate perps | Interest-rate perps & swaps | 🟢 Live | [ipor.io](https://www.ipor.io/) |
+| **PRISMA DEX** 🆕 | CLOB / Hybrid | Zero-KYC perpetual futures DEX on Arbitrum One offering 0.000% retail Maker/Taker fees, up to 169x leverage (BTC, ETH, SOL, Gold, XMR, ZEC), free built-in VPVR/CVD/FVG charts, and Arbiscan-verified contracts | 🟢 Live | [prismadex.xyz](https://prismadex.xyz) |
 
 ---
 
