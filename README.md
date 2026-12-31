@@ -290,6 +290,7 @@ A new wave of perp DEXs offers exposure to **stocks, commodities, oil, and inter
 | **Parcl** | Real-estate index perps | Solana | 🟢 Live | [parcl.co](https://parcl.co/) |
 | **Gains Network (gTrade)** | FX, equities, crypto | Polygon, Arbitrum | 🟢 Live | [gains.trade](https://gains.trade/) |
 | **Ventuals** | Pre-IPO equity perps | Hyperliquid L1 | 🟢 Live | [ventuals.com](https://app.ventuals.com/) |
+| **BBX DEX** | Stocks, ETFs, indices, commodities, crypto | Arbitrum | 🟢 Live | [bbx.com](https://bbx.com) |
 
 ---
 
