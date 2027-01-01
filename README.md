@@ -339,6 +339,7 @@ Pro-grade interfaces for serious traders — Bloomberg-style charts, advanced or
 | **Brahma** | Hyperliquid + EVMs | Strategy orchestration layer for automated perp trading | 🟢 Live | [brahma.fi](https://brahma.fi/) |
 | **Defined.fi** | Multi-chain | Multi-chain terminal & token screener with Hyperliquid support | 🟢 Live | [defined.fi](https://defined.fi/) |
 | **Pear Interface** | Arbitrum | Pair-trading terminal on Pear Protocol | 🟢 Live | [pear.garden](https://pear.garden/) |
+| **TrueNorth** | Hyperliquid, Lighter, Ondo Perps, PopDEX | Non-custodial desktop AI terminal, 0 bps TrueNorth builder fee on Hyperliquid and PopDEX, manual Arbitrage Scanner, 58-tool read-only MCP server | 🟢 Live | [truenorth.xyz](https://truenorth.xyz/) |
 | **Phantom Perps** | Hyperliquid | Hyperliquid trading inside Phantom wallet | 🟢 Live | [phantom.com](https://phantom.com/) |
 | **MetaMask Perps** | Hyperliquid | Hyperliquid trading inside MetaMask | 🟢 Live | [metamask.io](https://metamask.io/) |
 
